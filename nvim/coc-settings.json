@@ -1,0 +1,27 @@
+{
+  "languageserver": {
+    "lua": {
+      "command": "lua-language-server",
+      "rootPatterns": ["lua.mod"],
+      "trace.server": "verbose",
+      "filetypes": ["lua"]
+    }, "zig" :
+		{
+			"command": "zls",
+			"rootPatterns": ["zig.mod"],
+			"trace.server": "verbose",
+			"filetypes" : ["zig"]
+		}, "c" : 
+		{
+			"command": "ccls",
+			"rootPatterns": ["c.mod"],
+			"trace.server": "verbose",
+			"filetypes": ["c"]
+		}, "odin" :
+		{
+			"command": "ols",
+			"rootPatterns": ["ols.json"],
+			"filetypes": ["odin"]
+		}
+  }
+}

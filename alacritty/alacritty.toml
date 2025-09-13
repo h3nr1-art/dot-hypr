@@ -1,0 +1,38 @@
+[window]
+blur = true
+startup_mode = "Maximized"
+
+[font]
+size = 18
+
+[general]
+import = [
+    "~/.config/alacritty/themes/gruvbox_material_hard_dark.toml"
+]
+
+[font.bold]
+family = "Miracode"
+style = "Bold"
+
+[font.bold_italic]
+family = "Miracode"
+style = "Bold Italic"
+
+[font.italic]
+family = "Miracode"
+style = "Italic"
+
+[font.normal]
+family = "Miracode"
+style = "Regular"
+
+[[keyboard.bindings]]
+key = "Back"
+mods = "Command"
+chars = "\u0015"
+
+[[keyboard.bindings]]
+key = "Back"
+mods = "Control | Shift"
+chars = "\u001b\u007f"
+
